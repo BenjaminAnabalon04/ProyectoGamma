@@ -36,7 +36,7 @@ function App() {
     <BrowserRouter>
       <Encabezado />
       <Routes>
-        <Route path="/" element={<Inicio />} />
+        <Route path="/" element={<Login />} />
         <Route path="/estado" element={<Estado />} />
         <Route path="/login" element={<Login />} />
 

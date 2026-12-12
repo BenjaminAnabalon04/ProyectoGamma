@@ -511,25 +511,7 @@ export default function DetalleOrden() {
 
       {hoja && !completado && (
         <>
-          <div className="seccion-titulo">
-            <Icono nombre="checklist" tamano={20} />
-            Registro del servicio
-          </div>
-
-          <div className="botonera">
-            <button type="button" className="boton" onClick={() => navigate('/checklist-insumos')}>
-              Checklist
-            </button>
-            <button type="button" className="boton boton-claro" onClick={() => navigate('/materiales')}>
-              Materiales
-            </button>
-            <button type="button" className="boton boton-claro" onClick={() => navigate('/presupuesto')}>
-              Presupuesto
-            </button>
-            <button type="button" className="boton boton-claro" onClick={() => navigate('/evidencias-firma')}>
-              Fotos y firma
-            </button>
-          </div>
+          
 
           {hoja.estado_servicio !== 'FINALIZADO' && (
             <form onSubmit={finalizarServicio} className="tarjeta">
